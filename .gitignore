@@ -1,0 +1,110 @@
+# Virtual environment
+venv/
+env/
+.env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Output files and downloads
+*.mp3
+*.mp4
+*.m4a
+*.ts
+*.webm
+*.aac
+*.wav
+*.flac
+*.mp2
+
+# Temporary files
+temp/
+tmp/
+.tmp/
+*.temp
+*.temporary
+m3u8_download_*/
+
+# Logs
+*.log
+*.out
+*.err
+debug.log
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Network drives
+.nfs*
+
+# Local configuration and secrets
+config.local.*
+secrets.*
+.secrets/
+auth.json
+credentials.json
+
+# Downloaded playlists
+*.m3u8
+*.m3u
+
+# Downloads directory - keep structure but ignore contents
+downloads/*
+!downloads/.gitkeep
